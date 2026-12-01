@@ -687,6 +687,24 @@
       "ipnsName": null,
       "verification": null,
       "notes": []
+    },
+    {
+      "runId": "2026-11-30T22-42-02Z-incremental",
+      "county": "osceola",
+      "mode": "incremental",
+      "startedAt": "2026-11-30T22:42:02.625Z",
+      "finishedAt": null,
+      "status": "running",
+      "pipelineCommit": "f3e08f07acc065d5e99b060118ee915e8e04a83c",
+      "sources": [],
+      "tableCounts": {},
+      "tableDeltas": {},
+      "manifestCid": null,
+      "rootCid": null,
+      "previousRootCid": "bafybeiepew3pns2e2o2sdb2awlhcwbge7ttgixw3cc5ae3fflhz3dtvupu",
+      "ipnsName": null,
+      "verification": null,
+      "notes": []
     }
   ]
 }
