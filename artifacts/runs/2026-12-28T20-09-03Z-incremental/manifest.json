@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "1.0",
+  "county": "osceola",
+  "countyFips": "12097",
+  "runId": "2026-12-28T20-09-03Z-incremental",
+  "publishedAt": "2026-12-28T20:09:29.147Z",
+  "root": {
+    "name": "",
+    "cid": "bafybeihjpcnf4wfnurh7apv2ycvavn7y5jvrnoxpaqtwls4cizyocxxani",
+    "size": 65702599,
+    "codec": "directory",
+    "digest": "sha256:c3100e25d09190053e2d29ec1fa9b9a81ad82aedcc6c9880976e62e62d51b1b7",
+    "mediaType": null,
+    "rowCount": null,
+    "origins": []
+  },
+  "car": {
+    "fileName": "run.car",
+    "size": 65712830,
+    "digest": "sha256:c3100e25d09190053e2d29ec1fa9b9a81ad82aedcc6c9880976e62e62d51b1b7",
+    "cid": "bafybeihjpcnf4wfnurh7apv2ycvavn7y5jvrnoxpaqtwls4cizyocxxani"
+  },
+  "artifacts": [
+    {
+      "name": "coverage.json",
+      "cid": "bafybeigl3m2yrqwekpo3jfxqvuef4smqqgsvayikfbhca5nta44kiniwbm",
+      "size": 24285,
+      "codec": "file",
+      "digest": "sha256:021c5ad1e132121758a38e2b27173e3e590bb76fd1d92dc02275b5e7ef05e513",
+      "mediaType": "application/json",
+      "rowCount": null,
+      "origins": []
+    },
+    {
+      "name": "query-tables",
+      "cid": "bafybeieninzdp57nifn3s4ufohocqeernlms6c27yc7jglzfphkoa2cnsa",
+      "size": 65589315,
+      "codec": "directory",
+      "digest": "sha256:c3100e25d09190053e2d29ec1fa9b9a81ad82aedcc6c9880976e62e62d51b1b7",
+      "mediaType": null,
+      "rowCount": null,
+      "origins": []
+    },
+    {
+      "name": "query-tables/contractors.parquet",
+      "cid": "bafybeiefusngdkglg5itnq4wrlxfb7dsxejcij7g2d3y25uywmbbwshwrq",
+      "size": 216012,
+      "codec": "file",
+      "digest": "sha256:49f1cfceac182e65d67a09d04ff11d47b7378532420431b2f7a6e1534b98795a",
+      "mediaType": "application/vnd.apache.parquet",
+      "rowCount": 4593,
+      "origins": []
+    },
+    {
+      "name": "query-tables/permits.parquet",
+      "cid": "bafybeiadykel3efvvvj5kuu3arnt5qhjeq72mwdko2iagighahmtf6xe6m",
+      "size": 37652657,
+      "codec": "file",
+      "digest": "sha256:5ac56407ff2cf259adee164c794e545f7d6481535c6ab8655f59b1b4ecff0251",
+      "mediaType": "application/vnd.apache.parquet",
+      "rowCount": 317331,
+      "origins": []
+    },
+    {
+      "name": "query-tables/places.parquet",
+      "cid": "bafybeiexj4srdha3u2vledjwx4ldvtlcepoih2jr5emm4rwob2t55c4qt4",
+      "size": 1441716,
+      "codec": "file",
+      "digest": "sha256:4ded6fe6ddcb321c183ee789e12b06cddec66df91b88d5d4af21b8ca1267ad39",
+      "mediaType": "application/vnd.apache.parquet",
+      "rowCount": 19057,
+      "origins": []
+    },
+    {
+      "name": "query-tables/properties.parquet",
+      "cid": "bafybeidmzpju2kn36ye2qd3m6g3t2bpa73xd233vlwipuutqnbmwcosebe",
+      "size": 26262568,
+      "codec": "file",
+      "digest": "sha256:d5da66a2ac427b5a7a99ef188fe4264d143d07dbffdc31582f2564c1e4cb4f2a",
+      "mediaType": "application/vnd.apache.parquet",
+      "rowCount": 210853,
+      "origins": []
+    },
+    {
+      "name": "samples",
+      "cid": "bafybeigo7wwxmxbmiyq4gmh4gt4dnyu2xohqqbamuisnpdprc2z4iaxuim",
+      "size": 88810,
+      "codec": "directory",
+      "digest": "sha256:c3100e25d09190053e2d29ec1fa9b9a81ad82aedcc6c9880976e62e62d51b1b7",
+      "mediaType": null,
+      "rowCount": null,
+      "origins": []
+    },
+    {
+      "name": "samples/aged-roofs-sample.csv",
+      "cid": "bafybeifusqcmkvvymd2l3zxvozffi27ru3lfxgyq43fhfc2tts6m7a6klu",
+      "size": 226,
+      "codec": "file",
+      "digest": "sha256:be3d02d1abebfd977a6f0cc9bcc8d4692049a27dc79a286d72111bb75896b120",
+      "mediaType": "text/csv",
+      "rowCount": null,
+      "origins": []
+    },
+    {
+      "name": "samples/long-open-roofing-permits-sample.csv",
+      "cid": "bafybeighk5d7p545qy5ljqkdholi2mbqz2zu726kj4gcrz5vfejxbbyisy",
+      "size": 88407,
+      "codec": "file",
+      "digest": "sha256:263eb5a25a5a8c8382a180aa073fbfdb2603376a5dbeef994b0851e74cdb8574",
+      "mediaType": "text/csv",
+      "rowCount": null,
+      "origins": []
+    }
+  ],
+  "ipns": {
+    "name": "k51qzi5uqu5dj6np6f9gfvamtn0z1a4kcnbn1jpaba5im6i1msabllgebus21p",
+    "label": "oracle-osceola-runs",
+    "resolvedCid": "bafybeihjpcnf4wfnurh7apv2ycvavn7y5jvrnoxpaqtwls4cizyocxxani",
+    "publishedAt": "2026-12-28T20:09:29.147Z"
+  },
+  "previousRootCid": "bafybeiepew3pns2e2o2sdb2awlhcwbge7ttgixw3cc5ae3fflhz3dtvupu",
+  "gateways": [
+    "https://ipfs.io",
+    "https://dweb.link",
+    "https://gateway.pinata.cloud",
+    "https://w3s.link"
+  ]
+}
